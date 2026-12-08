@@ -1,380 +1,189 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<meta name="description" content="Teh Tarik Nusantara Rasa Tiada Tara: minuman teh segar dengan jelly, siap titip di toko-toko.">
-<meta name="keywords" content="teh tarik, minuman Nusantara, teh segar, teh jelly">
-<meta name="theme-color" content="#f8e9d2">
-
-<!-- Favicon -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teh Tarik Nusantara — Rasa Tiada Tara</title>
+<meta name="description" content="Teh tarik creamy khas Nusantara dalam botol dan cup, kini ada varian Matcha 220 ml. Tersedia di toko-toko mitra di Jawa Barat dan Jawa Tengah.">
+<meta name="theme-color" content="#fdf7e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b150e" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://tehtariknusantara.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teh Tarik Nusantara">
+<meta property="og:title" content="Teh Tarik Nusantara — Rasa Tiada Tara">
+<meta property="og:description" content="Teh tarik creamy khas Nusantara dalam botol dan cup, kini ada varian Matcha 220 ml. Tersedia di toko-toko mitra di Jawa Barat dan Jawa Tengah.">
+<meta property="og:url" content="https://tehtariknusantara.com/">
+<meta property="og:image" content="https://tehtariknusantara.com/og-banner.jpg">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="ikon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="ikon-48.png">
-<link rel="icon" type="image/png" sizes="512x512" href="ikon-512.png">
-
-<!-- Apple Touch Icon -->
 <link rel="apple-touch-icon" sizes="192x192" href="ikon-192.png">
-
-<!-- Manifest -->
 <link rel="manifest" href="manifest.json">
-
-<title>Teh Tarik Nusantara — Rasa Tiada Tara</title>
-
-<!-- Schema.org JSON-LD -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Teh Tarik Nusantara",
-  "url": "https://tehtariknusantara.com",
-  "logo": "https://tehtariknusantara.com/ikon-512.png"
-}
-</script>
-<!-- Font & Icons -->
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
- :root{
-  --cream-1:#fdf7e7;
-  --cream-2:#f8e9d2;
-  --accent:#b3874f;
-  --accent-dark:#8c6231;
-  --text:#4b3b2a;
-  --muted:#7b6a58;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-
-body{
-  font-family:'Fredoka',sans-serif;
-  background:#fdf7e7;
-  color:var(--text);
-  line-height:1.5;
-  overflow-x:hidden;
-  user-select:none;
-  -webkit-tap-highlight-color:transparent;
-}
-
-img{max-width:100%;display:block;border-radius:12px;aspect-ratio:1/1;object-fit:cover;}
-a{text-decoration:none;color:inherit}
-
-    /* NAVBAR */
-nav{
-  position:fixed;top:0;left:0;right:0;
-  background:var(--accent-dark);
-  color:#fff;
-  height:64px;
-  display:flex;justify-content:center;align-items:center;gap:10px;
-  box-shadow:0 2px 6px rgba(0,0,0,.15);
-  z-index:1000;
-}
-nav img{width:42px;height:42px;}
-nav .title{font-weight:700;font-size:1.1rem;}
-
-    /* PAGE WRAPPER UNTUK TRANSISI */
-    #page{
-      transform-origin:center center;
-      transition:transform .5s ease, opacity .5s ease;
-    }
-
-    /* HERO */
-header.hero{
-  padding-top:80px;
-  text-align:center;
-}
- .hero-card{
-  background:#fff;
-  border-radius:16px;
-  overflow:hidden;
-  margin:0 12px;
-  box-shadow:0 4px 10px rgba(0,0,0,.08);
-  animation:fadein 1s ease;
-  }
-.hero-media{
-  height:320px;
-  background:url('foto.jpg') center/cover no-repeat;
-}
-.hero-content{padding:16px;}
-.hero h1{color:var(--accent-dark);font-size:1.8rem;}
-.hero .tag{color:var(--muted);font-size:.95rem;}
-.hero p{margin:8px 0 16px;font-size:.95rem;}
-.hero a.cta{
-  background:var(--accent);
-  color:#fff;
-  padding:10px 18px;
-  border-radius:8px;
-  font-weight:700;
-}
-
-/* MAIN */
-main{padding:18px;max-width:1000px;margin:auto;}
-section{margin-top:32px;}
-section h2{text-align:center;margin-bottom:14px;color:var(--accent-dark);}
-
-/* CARD */
-.card{
-  background:#fff;
-  border-radius:12px;
-  overflow:hidden;
-  box-shadow:0 3px 8px rgba(0,0,0,.06);
-}
-.card .photo{background:url('foto.jpg') center/cover no-repeat;aspect-ratio:1/1;}
-.card .content{padding:12px;}
-.card h3{color:var(--accent-dark);margin-bottom:6px;}
-.card p{color:var(--muted);font-size:.92rem;}
-
-.card-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:14px;
-}
-
-/* HORIZONTAL SCROLL */
-.h-scroll{
-  display:flex;
-  gap:12px;
-  overflow-x:auto;
-  padding:8px;
-}
-.h-scroll::-webkit-scrollbar{height:6px;}
-.h-scroll::-webkit-scrollbar-thumb{background:#c7a878;border-radius:6px;}
-.h-card{min-width:200px;flex:0 0 auto;}
-
-/* SOSMED */
-.socials{
-  display:flex;
-  gap:12px;
-  justify-content:center;
-  margin-top:12px;
-}
-.socials a{
-  width:40px;height:40px;
-  border-radius:50%;
-  background:#fff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  box-shadow:0 3px 8px rgba(0,0,0,.06);
-}
-.ig{color:#E1306C;}
-.fb{color:#1877F2;}
-.tt{color:#000;}
-
-/* FOOTER */
-/* FLOATING BUTTON */
-.fab-wrap{
-  position:fixed;
-  bottom:16px;
-  right:16px;
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  z-index:1100;
-}
-.fab{
-  width:52px;height:52px;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:#fff;
-  box-shadow:0 4px 10px rgba(0,0,0,.12);
-  border:none;
-}
-.fab i{font-size:20px;color:var(--accent-dark);}
-.fab.menu{color:var(--accent-dark);}
-
-.mini-menu{position:fixed;right:86px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:1099;}
-.mini-item{
-      display:flex;align-items:center;gap:8px;
-      background:white;padding:8px 12px;border-radius:10px;
-      box-shadow:0 8px 20px rgba(0,0,0,0.1);
-      transform:translateX(20px);opacity:0;transition:all .4s ease;
-    }
-    .mini-item.show{transform:translateX(0);opacity:1;}
-    .mini-item i{color:var(--accent-dark);}
-
-    @keyframes fadein{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
-
-    @media(max-width:520px){
-      .hero-media{height:260px;}
-      .h-card{min-width:180px;max-width:180px;}
-    }
-    footer{
-  margin:30px auto 10px;
-  background:var(--accent-dark);
-  color:white;
-  text-align:center;
-  padding:14px;
-  border-radius:10px;
-  font-size:.85rem;
-}
-  </style>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Teh Tarik Nusantara","url":"https://tehtariknusantara.com","logo":"https://tehtariknusantara.com/ikon-512.png","sameAs":["https://www.instagram.com/tehtarik_nusantara","https://www.facebook.com/profile.php?id=61583550478024"],
+"address":{"@type":"PostalAddress","addressLocality":"Cirebon","addressRegion":"Jawa Barat","addressCountry":"ID"},"hasMap":"https://maps.app.goo.gl/AEYHqJkZW7VqM29J7",
+"contactPoint":{"@type":"ContactPoint","telephone":"+62895322532985","contactType":"customer service","availableLanguage":"Indonesian"},"email":"pt.rizqunajayamandiri@gmail.com"}
+</script>
 </head>
 <body>
+<a class="skip" href="#isi">Langsung ke isi halaman</a>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="LogoTTN.png" alt="" width="42" height="42">Teh Tarik Nusantara</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span></button>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="index.html" aria-current="page">Beranda</a>
+      <a href="about.html">Tentang</a>
+      <a href="mitra.html">Mitra</a>
+      <a href="kontak.html">Kontak</a>
+      <a class="btn btn-wa btn-sm nav-cta" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20produk%20Teh%20Tarik%20Nusantara." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Cari toko terdekat</a>
+    </nav>
+  </div>
+</header>
+<main id="isi">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Teh Tarik Nusantara</p>
+      <h1>Rasa Tiada Tara</h1>
+      <p class="lead">Teh tarik creamy khas Nusantara dalam botol dan cup, siap dinikmati kapan saja. Sekarang ada varian Matcha.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20produk%20Teh%20Tarik%20Nusantara." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Cari toko terdekat</a>
+        <a class="btn btn-line" href="#produk">Lihat produk</a>
+      </div>
+      <div class="chips"><span class="chip">Botol &amp; cup</span><span class="chip">Berizin PIRT</span><span class="chip">Berlabel halal</span><span class="chip">10+ kota mitra</span></div>
+    </div>
+    <div class="arch">
+      <img src="hero.jpg" alt="Produk Teh Tarik Nusantara: botol Valencia, botol Almond, cup, dan botol Matcha di atas podium putih" width="900" height="1350">
+      <a class="new-tag" href="#produk">Baru: Matcha 220 ml</a>
+    </div>
+  </div>
+</section>
 
-  <!-- NAVBAR TETAP -->
-  <nav>
-    <img src="LogoTTN.png" alt="Logo Teh Tarik Nusantara">
-    <div class="title">Teh Tarik Nusantara</div>
-  </nav>
+<section class="sec" id="produk">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Produk kami</h2>
+      <p class="sub">Pilih ukuran dan kemasan yang cocok. Harga bisa berbeda di tiap daerah, jadi tanyakan toko terdekat lewat WhatsApp.</p>
+    </div>
+    <div class="p-grid">
+      <!-- NAMBAH PRODUK: salin satu blok <article> di bawah, ganti nama, ukuran, foto, dan deskripsi -->
+        <article class="p-card">
+          <div class="p-photo"><img src="valencia-350.jpg" alt="Botol Teh Tarik Nusantara Valencia 350 ml" width="768" height="1152" loading="lazy" decoding="async"></div>
+          <div class="p-body">
+            <span class="p-meta">Botol · 350 ml</span>
+            <h3>Valencia 350 ml</h3>
+            <p>Botol elegan yang mudah dibawa ke mana saja, untuk kamu yang suka teh tarik creamy dengan rasa tetap otentik.</p>
+            <a class="btn btn-brown btn-sm" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20Valencia%20350%20ml." target="_blank" rel="noopener">Cari di toko terdekat</a>
+          </div>
+        </article>
+        <article class="p-card">
+          <div class="p-photo"><img src="almond-250.jpg" alt="Botol Teh Tarik Nusantara Almond 250 ml" width="768" height="1152" loading="lazy" decoding="async"></div>
+          <div class="p-body">
+            <span class="p-meta">Botol · 250 ml</span>
+            <h3>Almond 250 ml</h3>
+            <p>Ukuran ringkas, pas jadi teman aktivitas harian. Rasa teh tarik manis yang lembut dan bikin nagih.</p>
+            <a class="btn btn-brown btn-sm" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20Almond%20250%20ml." target="_blank" rel="noopener">Cari di toko terdekat</a>
+          </div>
+        </article>
+        <article class="p-card">
+          <div class="p-photo"><img src="cup-350.jpg" alt="Cup Teh Tarik Nusantara 350 ml" width="768" height="1152" loading="lazy" decoding="async"></div>
+          <div class="p-body">
+            <span class="p-meta">Cup · 350 ml</span>
+            <h3>Cup 350 ml</h3>
+            <p>Tinggal minum tanpa ribet. Teh tarik creamy dan segar dalam cup 350 ml dengan jelly.</p>
+            <a class="btn btn-brown btn-sm" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20Cup%20350%20ml." target="_blank" rel="noopener">Cari di toko terdekat</a>
+          </div>
+        </article>
+        <article class="p-card matcha">
+          <div class="p-photo"><img src="matcha-220.jpg" alt="Botol Teh Tarik Nusantara Matcha 220 ml" width="768" height="1152" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='LogoTTN.png';this.classList.add('ph')"><span class="badge">Baru</span></div>
+          <div class="p-body">
+            <span class="p-meta">Botol · 220 ml</span>
+            <h3>Matcha 220 ml</h3>
+            <p>Varian baru dalam botol 220 ml. Matcha yang lembut dan creamy, ukurannya pas digenggam.</p>
+            <a class="btn btn-brown btn-sm" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya%20toko%20terdekat%20yang%20jual%20Matcha%20220%20ml." target="_blank" rel="noopener">Cari di toko terdekat</a>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
 
-  <!-- PAGE WRAPPER UNTUK TRANSISI -->
-  <div id="page">
+<section class="sec sec-alt" id="mitra">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Ada di kota mitra kami</h2>
+      <p class="sub">Teh Tarik Nusantara dijual lewat jaringan lebih dari 10 kota mitra di Jawa Barat dan Jawa Tengah.</p>
+    </div>
+    <ul class="g g4">
+        <li class="tile"><div class="img"><img src="Tim1.jpg" alt="Mitra Teh Tarik Nusantara Karawang" width="480" height="270" loading="lazy" decoding="async"></div><div class="t"><h3>Mitra Karawang</h3></div></li>
+        <li class="tile"><div class="img"><img src="crb.jpg" alt="Mitra Teh Tarik Nusantara Cirebon" width="360" height="480" loading="lazy" decoding="async"></div><div class="t"><h3>Mitra Cirebon</h3></div></li>
+        <li class="tile"><div class="img"><img src="sbg.jpg" alt="Mitra Teh Tarik Nusantara Subang" width="1152" height="520" loading="lazy" decoding="async"></div><div class="t"><h3>Mitra Subang</h3></div></li>
+        <li class="tile"><div class="img"><img src="brb.jpg" alt="Mitra Teh Tarik Nusantara Brebes" width="480" height="270" loading="lazy" decoding="async"></div><div class="t"><h3>Mitra Brebes</h3></div></li>
+        <li class="tile"><div class="img"><img src="hgl.jpg" alt="Mitra Teh Tarik Nusantara Haurgeulis" width="480" height="270" loading="lazy" decoding="async"></div><div class="t"><h3>Mitra Haurgeulis</h3></div></li>
+        <li class="tile"><div class="img"><img src="LogoTTN.png" alt="Logo Teh Tarik Nusantara, foto mitra Purwakarta segera ditambahkan" width="480" height="480" loading="lazy" decoding="async" class="ph"></div><div class="t"><h3>Mitra Purwakarta</h3></div></li>
+        <li class="tile"><div class="img"><img src="LogoTTN.png" alt="Logo Teh Tarik Nusantara, foto mitra Pekalongan segera ditambahkan" width="480" height="480" loading="lazy" decoding="async" class="ph"></div><div class="t"><h3>Mitra Pekalongan</h3></div></li>
+        <li class="tile"><div class="img"><img src="LogoTTN.png" alt="Logo Teh Tarik Nusantara, foto mitra Tasikmalaya segera ditambahkan" width="480" height="480" loading="lazy" decoding="async" class="ph"></div><div class="t"><h3>Mitra Tasikmalaya</h3></div></li>
+        <li class="tile tile-more"><div class="t"><h3>10+ kota mitra dan terus bertambah</h3><p>Mau tokomu jadi yang berikutnya?</p><a class="btn btn-wa btn-sm" style="margin-top:12px" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20tertarik%20jadi%20mitra.%20Bisa%20dijelaskan%20caranya%3F" target="_blank" rel="noopener">Hubungi kami</a></div></li>
+    </ul>
+  </div>
+</section>
 
-    <!-- HERO -->
-    <header class="hero">
-      <div class="hero-card" >
-        <div class="hero-media" style="background:url('banner.jpg') center/cover no-repeat;"></div>
-        <div class="hero-content">
-          <h1>Teh Tarik Nusantara</h1>
-          <p>Hadirkan cita rasa teh tarik autentik, creamy, dan khas Nusantara. Produk siap saji berkualitas yang disukai semua kalangan.</p>
-          <a class="cta">Scroll ke bawah</a>
+<section class="sec" id="kegiatan">
+  <div class="wrap">
+    <div class="sec-head"><h2>Kegiatan kami</h2><p class="sub">Dari evaluasi bulanan sampai pelatihan, tim kami terus tumbuh bersama.</p></div>
+    <ul class="g g4">
+      <li class="tile"><div class="img"><img src="Rapat.jpg" alt="Rapat evaluasi bulanan tim cabang" width="480" height="270" loading="lazy" decoding="async"></div><div class="t"><h3>Evaluasi bulanan</h3><p>Evaluasi kinerja tim di tiap cabang, diadakan setiap bulan.</p></div></li>
+      <li class="tile"><div class="img"><img src="konsolidasi.jpg" alt="Konsolidasi seluruh cabang" width="360" height="480" loading="lazy" decoding="async"></div><div class="t"><h3>Konsolidasi</h3><p>Diadakan 6 bulan sekali dan diikuti semua cabang.</p></div></li>
+      <li class="tile"><div class="img"><img src="aniv.jpg" alt="Anniversary Teh Tarik Nusantara di bukit Pamoyanan, Subang" width="480" height="360" loading="lazy" decoding="async"></div><div class="t"><h3>Anniversary</h3><p>Perayaan anniversary di bukit Pamoyanan, Subang.</p></div></li>
+      <li class="tile"><div class="img"><img src="ldr.jpg" alt="Pelatihan kepala cabang bersama owner" width="960" height="721" loading="lazy" decoding="async"></div><div class="t"><h3>Training leader</h3><p>Pelatihan kepala cabang yang dihadiri owner Teh Tarik Nusantara.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <div><h2>Mau jual Teh Tarik Nusantara di tokomu?</h2><p>Hubungi kami langsung lewat WhatsApp, kami jelaskan caranya.</p></div>
+      <a class="btn btn-wa" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20tertarik%20jadi%20mitra.%20Bisa%20dijelaskan%20caranya%3F" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Hubungi via WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="LogoTTN.png" alt="" width="42" height="42">Teh Tarik Nusantara</a>
+        <p>Rasa Tiada Tara.<br>Teh Tarik Nusantara Cabang Cirebon, Jawa Barat<br><a href="https://maps.app.goo.gl/AEYHqJkZW7VqM29J7" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Lihat lokasi di Google Maps</a></p>
+        <div class="socials">
+          <a href="https://www.instagram.com/tehtarik_nusantara" target="_blank" rel="noopener" aria-label="Instagram Teh Tarik Nusantara"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61583550478024" target="_blank" rel="noopener" aria-label="Facebook Teh Tarik Nusantara"><i class="fa-brands fa-facebook-f"></i></a>
         </div>
       </div>
-    </header>
-
-    <main>
-
-      <!-- PRODUK -->
-      <section id="produk">
-        <h2>Produk Unggulan</h2>
-        <div class="card-grid">
-          <div class="card">
-            <div class="photo" style="background:url('bb.jpg') center/cover no-repeat;"></div>
-            <div class="content">
-              <h3>Valencia 350ml</h3>
-              <p>Gaya modern, rasa tetap otentik! Botol Valencia hadir buat kamu yang suka teh tarik segar dengan kemasan elegan dan praktis dibawa ke mana aja. Nikmatin sensasi creamy-nya kapan pun kamu mau!</p>
-            </div>
-          </div>
-          <div class="card">
-            <div class="photo" style="background:url('bk.jpg') center/cover no-repeat;"></div>
-            <div class="content">
-              <h3>Almond 250ml</h3>
-              <p>Kecil-kecil tapi nagih! Botol Almond 250 ml siap nemenin aktivitas harianmu dengan rasa teh tarik manis lembut yang pas banget di lidah. Satu teguk langsung bikin semangat balik lagi!</p>
-            </div>
-          </div>
-          <div class="card">
-            <div class="photo" style="background:url('cb.jpg') center/cover no-repeat;"></div>
-            <div class="content">
-              <h3>Cup 350ml</h3>
-              <p>Langsung minum, langsung happy! Cup 350 ml cocok buat kamu yang pengen teh tarik enak tanpa ribet. Rasanya creamy, segar, dan selalu bikin pengen nambah!</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- MITRA -->
-      <section id="mitra">
-        <h2>Mitra Kami</h2>
-        <div class="h-scroll">
-          <div class="h-card card"><div class="photo" style="background:url('Tim1.jpg') center/cover no-repeat;"></div><div class="content"><h3>Mitra Karawang</h3></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('crb.jpg') center/cover no-repeat;"></div><div class="content"><h3>Mitra Cirebon</h3></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('sbg.jpg') center/cover no-repeat;"></div><div class="content"><h3>Mitra Subang</h3></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('brb.jpg') center/cover no-repeat;"></div><div class="content"><h3>Mitra Brebes</h3></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('hgl.jpg') center/cover no-repeat;"></div><div class="content"><h3>Mitra Haurgeulis</h3></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('LogoTTN.png') center/cover no-repeat;"></div><div class="content"><h3>Mitra Purwakarta</h3><p>(Segera hadir)</p></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('LogoTTN.png') center/cover no-repeat;"></div><div class="content"><h3>Mitra Pekalongan</h3><p>Segera hadir</p></div></div>
-        </div>
-        <div style="text-align:center;margin-top:12px;">
-          <a class="cta" href="kontak.html">Jadilah bagian dari Kami <br>Klik di sini</a>
-        </div>
-      </section>
-
-      <!-- KEGIATAN -->
-      <section id="kegiatan">
-        <h2>Kegiatan Kami</h2>
-        <div class="h-scroll">
-          <div class="h-card card"><div class="photo" style="background:url('Rapat.jpg') center/cover no-repeat;"></div><div class="content"><h3>Evaluasi Bulanan</h3><p>Mengevaluasi kinerja tim yang diadakan setiap bulan pada masing-masing cabang.</p></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('konsolidasi.jpg') center/cover no-repeat;"></div><div class="content"><h3>Konsolidasi</h3><p>Diadakan setiap 6 bulan sekali yang diikuti semua cabang.</p></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('aniv.jpg') center/cover no-repeat;"></div><div class="content"><h3>Anniversary</h3><p>Moment Anniversary TEH TARIK NUSANTARA di bukit Pamoyanan Subang.</p></div></div>
-          <div class="h-card card"><div class="photo" style="background:url('ldr.jpg') center/cover no-repeat;"></div><div class="content"><h3>Training Leader</h3><p>Pelatihan kepala cabang yang dihadiri oleh owner Teh Tarik Nusantara.</p></div></div>
-        </div>
-      </section>
-
-      <!-- SOSMED -->
-      <section id="sosmed">
-        <h2>Ikuti Kami</h2>
-        <div class="socials">
-          <a href="https://www.instagram.com/tehtarik_nusantara?igsh=OTI4ajB2YTgwY2V5" class="ig"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="fb"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="tt"><i class="fab fa-tiktok"></i></a>
-        </div>
-      </section>
-
-      <!-- LOGO BESAR -->
-      <section id="logo-akhir">
-        <div style="text-align:center;margin-top:24px;">
-          <img src="LogoTTN.png" alt="Logo Teh Tarik Nusantara" style="width:160px;margin:0 auto 8px;">
-          <h3>Teh Tarik Nusantara</h3>
-          <p style="color:var(--muted);">Rasa Tiada Tara</p>
-        </div>
-      </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>Jl. By Pass Ujungaris No. 56, Ujingaris - Widasari<br>Teh Tarik Nusantara — Rasa Tiada Tara<br>© 2025 Teh Tarik Nusantara. All rights reserved.</p>
-    </footer>
-
-  </div> <!-- END PAGE WRAPPER -->
-
-  <!-- FLOATING MENU -->
-  <div class="fab-wrap">
-    <button class="fab menu" id="menuBtn" title="Menu"><i class="fas fa-bars"></i></button>
+      <div>
+        <h3>Halaman</h3>
+        <ul><li><a href="index.html">Beranda</a></li><li><a href="about.html">Tentang</a></li><li><a href="mitra.html">Mitra</a></li><li><a href="kontak.html">Kontak</a></li></ul>
+      </div>
+      <div>
+        <h3>Hubungi kami</h3>
+        <ul>
+          <li><a href="https://wa.me/62895322532985" target="_blank" rel="noopener">WhatsApp 0895-3225-32985</a></li>
+          <li><a href="mailto:pt.rizqunajayamandiri@gmail.com">pt.rizqunajayamandiri@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">
+      © 2026 Teh Tarik Nusantara. Hak cipta dilindungi.
+    </p>
   </div>
-
-  <!-- MINI MENU -->
-  <div class="mini-menu" id="miniMenu">
-    <div class="mini-item"><i class="fas fa-home"></i><a href="index.html">Beranda</a></div>
-    <div class="mini-item"><i class="fas fa-info-circle"></i><a href="about.html">Tentang</a></div>
-    <div class="mini-item"><i class="fas fa-handshake"></i><a href="mitra.html">Mitra</a></div>
-    <div class="mini-item"><i class="fas fa-envelope"></i><a href="kontak.html">Kontak</a></div>
-  </div>
-
-  <script>
-    // Scroll animation
-    const sections = document.querySelectorAll("section");
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(en => {
-        if(en.isIntersecting) en.target.classList.add("show");
-      });
-    }, { threshold: 0.15 });
-    sections.forEach(s => io.observe(s));
-
-    // Mini menu toggle
-    const menuBtn = document.getElementById("menuBtn");
-    const miniMenu = document.getElementById("miniMenu");
-    let menuOpen = false;
-    menuBtn.addEventListener("click", () => {
-      menuOpen = !menuOpen;
-      miniMenu.querySelectorAll(".mini-item").forEach((it, i) => {
-        setTimeout(() => it.classList.toggle("show", menuOpen), i * 80);
-      });
-    });
-
-    // PAGE TRANSITION ZOOM IN/OUT
-    const page = document.getElementById("page");
-    document.querySelectorAll("a").forEach(link => {
-      if(link.href && link.target !== "_blank") {
-        link.addEventListener("click", e => {
-          e.preventDefault();
-          const url = link.href;
-          page.style.transform = "scale(0.9)";
-          page.style.opacity = "0";
-          setTimeout(() => {
-            window.location = url;
-          }, 300);
-        });
-      }
-    });
-
-    // Fade in page on load
-    window.addEventListener("load", () => {
-      page.style.transform = "scale(1)";
-      page.style.opacity = "1";
-    });
-  </script>
+</footer>
+<a class="fab-wa" href="https://wa.me/62895322532985?text=Halo%20Teh%20Tarik%20Nusantara%2C%20saya%20mau%20tanya." target="_blank" rel="noopener" aria-label="Chat WhatsApp Teh Tarik Nusantara"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="site.js"></script>
 </body>
 </html>
